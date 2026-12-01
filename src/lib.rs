@@ -1734,6 +1734,12 @@ impl Editor {
     }
     fn command(&mut self) {
         let command = self.prompt.trim().to_owned();
+        if !command.is_empty() && command.bytes().all(|byte| byte.is_ascii_digit()) {
+            let line = command.parse::<usize>().unwrap_or(usize::MAX);
+            self.apply(Action::GoLine(Some(line)));
+            self.message.clear();
+            return;
+        }
         if let Some(result) = parse_substitute(
             &command,
             self.row,

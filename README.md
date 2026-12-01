@@ -64,6 +64,7 @@ In **Normal**, i tasti agiscono sul testo. `:` apre la **Cmdline**; `Tab` comple
 | `0 ^` | Inizio riga e primo carattere non vuoto. |
 | `Inizio` / `Fine`, `PagSu` / `PagGiù` | Inizio/fine riga e schermata precedente/successiva. `Fine` sostituisce il movimento `$` in Normal. |
 | `gg G`, `42G` | Inizio/fine file, riga indicata. |
+| `:11` + `Invio` | Va alla riga 11. Se il numero supera le righe del file, va all'ultima. |
 | `{ }`, `%`, `H M L` | Paragrafi, parentesi corrispondente, posizione nella finestra. |
 | `f F t T` + carattere, `;` / `,` | Trova un carattere nella riga e ripete la ricerca. |
 | `/testo` / `?testo` + `Invio` | Cerca avanti o indietro con anteprima incrementale. |
